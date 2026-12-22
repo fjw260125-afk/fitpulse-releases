@@ -1,7 +1,12 @@
 {
-    "version":  "1.0.4",
-    "versionCode":  5,
-    "notes":  "1. 新增「公式与方案」：一键算出基础代谢 BMR、每日总消耗 TDEE 与减脂/维持/增肌每日热量\n2. 清晰给出蛋白质、碳水、健康脂肪建议克数，支持一键同步每日目标\n3. 新增减脂 vs 增肌速查对比表、通俗食物换算与极简热量公式\n4. 健身计划新增「推荐计划」一键导入（高效减脂 / 经典增肌 / 居家徒手零器械）",
-    "apkUrl":  "https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.4/fitpulse-android.apk",
+    "version":  "1.0.5",
+    "versionCode":  6,
+    "notes":  "1. 新增国内免 VPN 多线路自动加速（gh-proxy / hk.gh-proxy / wget.la / jsDelivr）\n2. 检测更新与下载 APK 失败时自动切换下一条线路\n3. 下载完成后校验 APK 文件头（防代理返回错误页），浏览器下载同样走加速线路\n4. 包含 v1.0.4 全部内容：热量公式计算器、减脂增肌指南与推荐训练计划",
+    "apkUrl":  "https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.5/fitpulse-android.apk",
+    "mirrorUrls":  [
+                       "https://gh-proxy.com/https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.5/fitpulse-android.apk",
+                       "https://hk.gh-proxy.com/https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.5/fitpulse-android.apk",
+                       "https://wget.la/https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.5/fitpulse-android.apk"
+                   ],
     "publishedAt":  "2026-12-22"
 }
