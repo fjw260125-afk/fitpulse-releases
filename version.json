@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "notes": "1. 内置默认公网自动更新源（启动自动检测新版，无需手填地址）\n2. 应用内进度条直连下载并拉起系统覆盖安装（保留本地记录）\n3. 首次安装默认空白状态，界面简洁纯净",
-  "apkUrl": "https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.3/fitpulse-android.apk",
-  "publishedAt": "2026-12-22"
+    "version":  "1.0.4",
+    "versionCode":  5,
+    "notes":  "1. 新增「公式与方案」：一键算出基础代谢 BMR、每日总消耗 TDEE 与减脂/维持/增肌每日热量\\n2. 清晰给出蛋白质、碳水、健康脂肪建议克数，支持一键同步每日目标\\n3. 新增减脂 vs 增肌速查对比表、通俗食物换算与极简热量公式\\n4. 健身计划新增「推荐计划」一键导入（高效减脂 / 经典增肌 / 居家徒手零器械）",
+    "apkUrl":  "https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.4/fitpulse-android.apk",
+    "publishedAt":  "2026-12-22"
 }
