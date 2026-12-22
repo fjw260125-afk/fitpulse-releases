@@ -1,0 +1,7 @@
+{
+  "version": "1.0.3",
+  "versionCode": 4,
+  "notes": "1. 内置默认公网自动更新源（启动自动检测新版，无需手填地址）\n2. 应用内进度条直连下载并拉起系统覆盖安装（保留本地记录）\n3. 首次安装默认空白状态，界面简洁纯净",
+  "apkUrl": "https://github.com/fjw260125-afk/fitpulse-releases/releases/download/v1.0.3/fitpulse-android.apk",
+  "publishedAt": "2026-12-22"
+}
